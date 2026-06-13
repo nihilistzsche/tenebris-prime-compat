@@ -1,0 +1,13 @@
+{
+  "name": "tenebris-prime-compat",
+  "version": "0.0.1",
+
+  "title": "Tenebris Prime Compatibility",
+  "description": "Adds a bioluminest version of the logistics teleporters from Telogistics and offshore-pump from aai-industry for use on Tenebris-Prime.",
+
+  "author": "Big_J, MeteorSwarm, nihilistzsche",
+  "license": "MIT",
+
+  "dependencies": ["base >= 2.0.32", "tenebris-prime", "? aai-industry", "? Telogistics" ],
+  "factorio_version": "2.0"
+}
